@@ -1,13 +1,11 @@
-
-
-
-
+#new game
 import asyncio
 import pygame
 import random
 import sys
 
 pygame.init()
+print("snake game started")
 
 # ---------------- SCREEN SETTINGS ----------------
 WIDTH = 600
